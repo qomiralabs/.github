@@ -48,8 +48,6 @@ Six letters, six lines of work, one lab. Pronounced koh-MEE-ra.
 </a>
 
 <p>
-  <a href="https://velorak.ai"><b>velorak.ai</b></a>
-  &nbsp;&nbsp;
   <a href="https://x.com/velorak" title="VELORAK on X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/x-dark.svg"><img src="./assets/velorak/x-light.svg" alt="X" width="20" height="20"></picture></a>
   &nbsp;
   <a href="https://www.linkedin.com/company/velorak" title="VELORAK on LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/linkedin-dark.png"><img src="./assets/velorak/linkedin-light.png" alt="LinkedIn" width="22" height="20"></picture></a>
@@ -59,7 +57,7 @@ Six letters, six lines of work, one lab. Pronounced koh-MEE-ra.
   <a href="https://discord.gg/velorak" title="VELORAK on Discord"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/discord-dark.svg"><img src="./assets/velorak/discord-light.svg" alt="Discord" width="20" height="20"></picture></a>
 </p>
 
-**[VELORAK](https://velorak.ai).** The inference platform for teams running AI in production. One gateway and smart router in front of every model, serving on your own GPUs or ours, with the cost of every request, customer and feature measured to the micro dollar. In development, with design partners onboarding first.
+**[VELORAK](https://velorak.ai).** The inference platform for teams running AI in production. One gateway and smart router in front of every model, serving on your own GPUs or ours, with the cost of every request, customer and feature measured to the micro dollar.
 
 ## Here
 
