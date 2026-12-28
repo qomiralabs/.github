@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/qomira-banner.png" alt="Qomira Labs. Frontier models and agents. Onchain systems and markets." width="100%">
+  <img src="./assets/qomira-banner.png" alt="Qomira Labs: research in AI, blockchain, quant and security, turned into products." width="100%">
 </p>
 
 <p align="center">
@@ -11,54 +11,47 @@
 
 ---
 
-Qomira Labs is a research company with two programmes that stand on their own. Models for video, audio, image, and text, and agents. Onchain protocols, markets, blockchain infrastructure, and quantitative research.
+Qomira Labs is a research lab. We work on AI, blockchain, quantitative finance and security, and we turn that research into products.
 
-We do the core work once, and our products take it to the people who use it.
+The hard part of this work is expensive and does not get cheaper by doing it again. So we do the research once, in one place, and each product built on it goes deep on one problem and ships.
+
+## What we research
+
+**AI.** Models for text, audio, image and video, and agents that plan, use tools and act under real limits. The training and serving systems they run on, and what it actually costs to run them. How models behave: what they refuse, what they remember about the people in their data, and how they hold up outside the lab.
+
+**Blockchain.** Protocols, liquidity, settlement and the infrastructure that moves value onchain. How these systems fail, and how to build them so they do not.
+
+**Quant.** Systematic research into markets, pricing and risk. Signals, execution and the models behind them, tested against real data rather than backtests alone.
+
+**Security.** Confidential deployment, supply chain and the integrity of systems that hold value or sensitive data. Attacks on models and protocols, and the defences we build into our own products first.
 
 ## What the name means
 
-Six letters, six lines of work, one company. Pronounced koh-MEE-ra.
+Six letters, six lines of work, one lab. Pronounced koh-MEE-ra.
 
 | | | |
 |---|---|---|
-| **Q** | Quant | Systematic research into markets, pricing, and risk. |
-| **O** | Onchain | Protocols, liquidity, settlement, and blockchain infrastructure. |
-| **M** | Models | Frontier models for video, audio, image, and text. |
-| **I** | Intelligence | Reasoning, evaluation, and the science of what these systems do. |
+| **Q** | Quant | Systematic research into markets, pricing and risk. |
+| **O** | Onchain | Protocols, liquidity, settlement and blockchain infrastructure. |
+| **M** | Models | Models for text, audio, image and video. |
+| **I** | Intelligence | Reasoning, evaluation and the science of what these systems do. |
 | **R** | Research | The work we publish. |
-| **A** | Agents | Systems that plan, use tools, and act. |
-
-## What we work on
-
-**Models and agents.** Video, audio, image, and text. Agents that plan, use tools, and act under real constraints.
-
-**Onchain and markets.** Protocols, liquidity, settlement, and blockchain infrastructure. Systematic research into markets, pricing, and risk.
-
-**Foundations.** The training and serving systems everything else runs on. Data collection, curation, and evaluation sets. Confidential deployment, supply chain, and the integrity of systems that hold value.
-
-**Physical AI.** Spatial models small enough to run on the machine. The environments these systems will be deployed into and that nobody has captured. Whether a policy survives dust, heat and ground that is not level, and the control layer that decides whether it can be deployed at all.
-
-**Safety, privacy and governance.** Whether a model refuses, in the language it is asked. What it remembers about the people in its data. Release norms, independent audit, and whose rules apply where.
+| **A** | Agents | Systems that plan, use tools and act. |
 
 ## Products
 
-The hard part of this work is expensive, and it does not get cheaper by being done repeatedly. So we do it in one place, and each product built on top of it goes deep on a single problem and ships.
-
-**[Juncta](https://juncta.xyz).** The internet capital market for on-chain assets. Spot trading, lending, perpetuals, options, launchpad, and native RWA tokenization on one liquidity architecture, so no capital is trapped in a silo.
-
-
-All three are in development. None is live yet.
+**[VELORAK](https://velorak.ai).** The inference platform for teams running AI in production. One gateway and smart router in front of every model, serving on your own GPUs or ours, with the cost of every request, customer and feature measured to the micro dollar. In development, with design partners onboarding first.
 
 ## Here
 
-Weights and model cards go to [Hugging Face](https://huggingface.co/qomiralabs). Code, tooling, and evaluation harnesses go here. We publish when the work is ready, so this account will look quiet between releases. That is the intended state, not neglect.
+Weights and model cards go to [Hugging Face](https://huggingface.co/qomiralabs). Code, tooling and evaluation harnesses go here. We publish when the work is ready, so this account will look quiet between releases.
 
-What will land: benchmarks and the evaluation sets behind them, model and dataset releases with the weights, measurements of what things actually cost to run, and the results our own systems fail. Negative results included, because a lab that publishes only its successes teaches everyone to hide.
+What will land: benchmarks and the evaluation sets behind them, model and dataset releases with their weights, measurements of what things cost to run, and the results our own systems fail. Negative results included.
 
-Two rules we hold ourselves to. The runnable artifact is the release and the paper is its documentation, so nothing is announced that is not runnable the same day. And every model release carries its cost: parameters, quantised footprint, throughput on a named device, and measured latency.
+Two rules we hold ourselves to. The runnable artifact is the release and the paper is its documentation, so nothing is announced that is not runnable the same day. And every model release states its cost: parameters, quantised footprint, throughput on a named device and measured latency.
 
 ## Contact
 
 Research correspondence: [research@qomiralabs.com](mailto:research@qomiralabs.com)
 Anything else: [hello@qomiralabs.com](mailto:hello@qomiralabs.com)
-Press, partnerships, and brand assets: [brand@qomiralabs.com](mailto:brand@qomiralabs.com)
+Press, partnerships and brand assets: [brand@qomiralabs.com](mailto:brand@qomiralabs.com)
