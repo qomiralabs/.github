@@ -48,11 +48,11 @@ Six letters, six lines of work, one lab. Pronounced koh-MEE-ra.
 </a>
 
 <p>
-  <a href="https://x.com/velorak" title="VELORAK on X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/x-dark.svg"><img src="./assets/velorak/x-light.svg" alt="X" width="20" height="20"></picture></a>
+  <a href="https://x.com/velorakai" title="VELORAK on X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/x-dark.svg"><img src="./assets/velorak/x-light.svg" alt="X" width="20" height="20"></picture></a>
   &nbsp;
   <a href="https://www.linkedin.com/company/velorak" title="VELORAK on LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/linkedin-dark.png"><img src="./assets/velorak/linkedin-light.png" alt="LinkedIn" width="22" height="20"></picture></a>
   &nbsp;
-  <a href="https://www.youtube.com/@velorak" title="VELORAK on YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/youtube-dark.svg"><img src="./assets/velorak/youtube-light.svg" alt="YouTube" width="20" height="20"></picture></a>
+  <a href="https://www.youtube.com/@velorakai" title="VELORAK on YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/youtube-dark.svg"><img src="./assets/velorak/youtube-light.svg" alt="YouTube" width="20" height="20"></picture></a>
   &nbsp;
   <a href="https://discord.gg/velorak" title="VELORAK on Discord"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/discord-dark.svg"><img src="./assets/velorak/discord-light.svg" alt="Discord" width="20" height="20"></picture></a>
 </p>
