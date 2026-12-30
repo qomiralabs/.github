@@ -54,7 +54,7 @@ Six letters, six lines of work, one lab. Pronounced koh-MEE-ra.
   &nbsp;
   <a href="https://www.youtube.com/@velorakai" title="VELORAK on YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/youtube-dark.svg"><img src="./assets/velorak/youtube-light.svg" alt="YouTube" width="20" height="20"></picture></a>
   &nbsp;
-  <a href="https://discord.gg/velorak" title="VELORAK on Discord"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/discord-dark.svg"><img src="./assets/velorak/discord-light.svg" alt="Discord" width="20" height="20"></picture></a>
+  <a href="https://discord.gg/vv7mVyWfNJ" title="VELORAK on Discord"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velorak/discord-dark.svg"><img src="./assets/velorak/discord-light.svg" alt="Discord" width="20" height="20"></picture></a>
 </p>
 
 **[VELORAK](https://velorak.ai).** The inference platform for teams running AI in production. One gateway and smart router in front of every model, serving on your own GPUs or ours, with the cost of every request, customer and feature measured to the micro dollar.
